@@ -126006,5 +126006,409 @@
       "Sheik"
     ],
     "timestamp": 10785
+  },
+  {
+    "id": 10329,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "The Reek",
+    "player1Characters": [
+      "Sheik",
+      "Zelda"
+    ],
+    "player2": "Soup",
+    "player2Characters": [
+      "Marth"
+    ]
+  },
+  {
+    "id": 10330,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Mari Stars",
+    "player1Characters": [
+      "Jigglypuff"
+    ],
+    "player2": "Izzt",
+    "player2Characters": [
+      "Falco"
+    ],
+    "timestamp": 659
+  },
+  {
+    "id": 10331,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "W_NDI",
+    "player1Characters": [
+      "Jigglypuff"
+    ],
+    "player2": "sam",
+    "player2Characters": [
+      "Sheik"
+    ],
+    "timestamp": 1228
+  },
+  {
+    "id": 10332,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Slowking",
+    "player1Characters": [
+      "Falco"
+    ],
+    "player2": "AbsoluteBott",
+    "player2Characters": [
+      "Falco"
+    ],
+    "timestamp": 1595
+  },
+  {
+    "id": 10333,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Tuffy",
+    "player1Characters": [
+      "Peach"
+    ],
+    "player2": "FawkesBC",
+    "player2Characters": [
+      "Captain Falcon"
+    ],
+    "timestamp": 1859
+  },
+  {
+    "id": 10334,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Tuffy",
+    "player1Characters": [
+      "Peach"
+    ],
+    "player2": "The Reek",
+    "player2Characters": [
+      "Zelda"
+    ],
+    "timestamp": 2120
+  },
+  {
+    "id": 10335,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "sam",
+    "player1Characters": [
+      "Sheik"
+    ],
+    "player2": "Izzt",
+    "player2Characters": [
+      "Falco"
+    ],
+    "timestamp": 2445
+  },
+  {
+    "id": 10336,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Slowking",
+    "player1Characters": [
+      "Falco"
+    ],
+    "player2": "W_NDI",
+    "player2Characters": [
+      "Jigglypuff"
+    ],
+    "timestamp": 2936
+  },
+  {
+    "id": 10337,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "AbsoluteBott",
+    "player1Characters": [
+      "Falco"
+    ],
+    "player2": "W_NDI",
+    "player2Characters": [
+      "Jigglypuff"
+    ],
+    "timestamp": 3386
+  },
+  {
+    "id": 10338,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "FawkesBC",
+    "player1Characters": [
+      "Captain Falcon"
+    ],
+    "player2": "Izzt",
+    "player2Characters": [
+      "Falco"
+    ],
+    "timestamp": 3687
+  },
+  {
+    "id": 10339,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Soup",
+    "player1Characters": [
+      "Marth"
+    ],
+    "player2": "sam",
+    "player2Characters": [
+      "Sheik"
+    ],
+    "timestamp": 4067
+  },
+  {
+    "id": 10340,
+    "youtubeId": "nSCCyV6zIWM",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Tuffy",
+    "player1Characters": [
+      "Peach"
+    ],
+    "player2": "Slowking",
+    "player2Characters": [
+      "Falco"
+    ],
+    "timestamp": 4757
+  },
+  {
+    "id": 10341,
+    "youtubeId": "XyDLDAXUoOg",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "W_NDI",
+    "player1Characters": [
+      "Jigglypuff"
+    ],
+    "player2": "The Reek",
+    "player2Characters": [
+      "Sheik",
+      "Zelda"
+    ]
+  },
+  {
+    "id": 10342,
+    "youtubeId": "XyDLDAXUoOg",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Slowking",
+    "player1Characters": [
+      "Falco"
+    ],
+    "player2": "Tuffy",
+    "player2Characters": [
+      "Peach"
+    ],
+    "timestamp": 1248
+  },
+  {
+    "id": 10343,
+    "youtubeId": "XyDLDAXUoOg",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Mari Stars",
+    "player1Characters": [
+      "Jigglypuff"
+    ],
+    "player2": "W_NDI",
+    "player2Characters": [
+      "Fox"
+    ],
+    "timestamp": 1703
+  },
+  {
+    "id": 10344,
+    "youtubeId": "XyDLDAXUoOg",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Tuffy",
+    "player1Characters": [
+      "Peach"
+    ],
+    "player2": "The Reek",
+    "player2Characters": [
+      "Zelda",
+      "Sheik"
+    ],
+    "timestamp": 2415
+  },
+  {
+    "id": 10345,
+    "youtubeId": "XyDLDAXUoOg",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "sam",
+    "player1Characters": [
+      "Sheik"
+    ],
+    "player2": "Tuffy",
+    "player2Characters": [
+      "Peach"
+    ],
+    "timestamp": 2957
+  },
+  {
+    "id": 10346,
+    "youtubeId": "XyDLDAXUoOg",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Slowking",
+    "player1Characters": [
+      "Falco"
+    ],
+    "player2": "W_NDI",
+    "player2Characters": [
+      "Jigglypuff"
+    ],
+    "timestamp": 3432
+  },
+  {
+    "id": 10347,
+    "youtubeId": "XyDLDAXUoOg",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "W_NDI",
+    "player1Characters": [
+      "Jigglypuff"
+    ],
+    "player2": "Tuffy",
+    "player2Characters": [
+      "Peach"
+    ],
+    "timestamp": 4055
+  },
+  {
+    "id": 10348,
+    "youtubeId": "XyDLDAXUoOg",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Slowking",
+    "player1Characters": [
+      "Falco"
+    ],
+    "player2": "W_NDI",
+    "player2Characters": [
+      "Jigglypuff"
+    ],
+    "timestamp": 5018
+  },
+  {
+    "id": 10349,
+    "youtubeId": "qtBwRXXmEr4",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "AbsoluteBott",
+    "player1Characters": [
+      "Falco"
+    ],
+    "player2": "Soup",
+    "player2Characters": [
+      "Marth"
+    ],
+    "timestamp": 568
+  },
+  {
+    "id": 10350,
+    "youtubeId": "qtBwRXXmEr4",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "AbsoluteBott",
+    "player1Characters": [
+      "Ganondorf"
+    ],
+    "player2": "Izzt",
+    "player2Characters": [
+      "Captain Falcon",
+      "Falco",
+      "Link"
+    ],
+    "timestamp": 1448
+  },
+  {
+    "id": 10351,
+    "youtubeId": "qtBwRXXmEr4",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Soup",
+    "player1Characters": [
+      "Marth"
+    ],
+    "player2": "Izzt",
+    "player2Characters": [
+      "Falco",
+      "Link"
+    ],
+    "timestamp": 2522
+  },
+  {
+    "id": 10352,
+    "youtubeId": "XyDLDAXUoOg",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "Tuffy",
+    "player1Characters": [
+      "Peach"
+    ],
+    "player2": "sam",
+    "player2Characters": [
+      "Sheik"
+    ],
+    "timestamp": 779
+  },
+  {
+    "id": 10353,
+    "youtubeId": "qtBwRXXmEr4",
+    "date": "2026-12-01",
+    "tournament": "Foreside: PftC Weekly #25",
+    "tournamentShort": "Foreside 25",
+    "player1": "AbsoluteBott",
+    "player1Characters": [
+      "Falco"
+    ],
+    "player2": "Izzt",
+    "player2Characters": [
+      "Falco",
+      "Link"
+    ]
   }
 ]
