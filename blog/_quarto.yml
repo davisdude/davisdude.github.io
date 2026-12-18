@@ -1,6 +1,12 @@
 project:
   type: website
 
+filters:
+  - ../scripts/replace-images.lua
+
+image-url-prefix: "blog"
+disable-replace-images: false
+
 website:
   description: "A collection of stuff."
   site-url: https://davisdude.github.io
