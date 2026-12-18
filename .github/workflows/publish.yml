@@ -26,6 +26,9 @@ jobs:
       - name: Install Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
+      # TODO: Install python-yaml jupyter-nbformat jupyter-nbclient python-ipykernel
+      # TODO: python -m ipykernel install --user --name python3 --display-name "Python 3"
+
       - name: Copy
         run: |
           mkdir -p site

@@ -8,8 +8,8 @@ listing:
   categories: true
   sort-ui: true
   filter-ui: true
+  exclude:
+    hidden: true
 page-layout: full
 title-block-banner: true
 ---
-
-

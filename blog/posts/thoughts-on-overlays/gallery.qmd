@@ -1,0 +1,35 @@
+---
+title: "Overlay Gallery"
+hidden: true
+format: html
+toc: false
+execute:
+    echo: false
+    warning: false
+---
+
+A selection of overlays from tournaments throughout history; mostly majors and
+premiers (according to Liquipedia), with some arbitrarily picked smaller
+tournaments thrown in.
+
+```{python}
+#| echo: false
+
+import csv
+import html
+from pathlib import Path
+from IPython.display import display, Markdown
+
+with open("overlays.csv", newline="", encoding="utf-8") as f:
+    images = list(csv.DictReader(f))
+
+images = sorted(images, key=lambda item: item["date"])
+
+items = []
+for image in images:
+    path = Path(image["path"])
+    caption = html.escape(f"{image['tournament']} ({image["date"]})", quote=True)
+    items.append(f"![{caption}]({path}){{.lightbox group='overlays' height=7em}}")
+
+display(Markdown(("\n").join(items)))
+```
