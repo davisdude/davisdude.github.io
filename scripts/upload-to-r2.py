@@ -40,15 +40,16 @@ def upload(
         content = {}
 
     for image in images:
+        if image in content:
+            print(f"Skipping {image}")
+            continue
+
         image_path = Path(image)
         content_type, _ = mimetypes.guess_type(image_path)
         if not content_type or not content_type.startswith("image/"):
             continue
 
         key = ("-").join(image_path.parts)
-        if key in content:
-            print(f"Skipping {image}")
-            continue
 
         print(f"Uploading {image}")
         s3.upload_file(image, bucket, key, ExtraArgs={"ContentType": content_type})
