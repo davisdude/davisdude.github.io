@@ -1,8 +1,10 @@
 ---
 title: "Overlay Gallery"
 hidden: true
-format: html
-toc: false
+format:
+    html:
+        include-in-header: glightbox-head.html
+        include-after-body: glightbox-tail.html
 execute:
     echo: false
     warning: false
@@ -18,7 +20,7 @@ tournaments thrown in.
 import csv
 import html
 from pathlib import Path
-from IPython.display import display, Markdown
+from IPython.display import display, HTML
 
 with open("overlays.csv", newline="", encoding="utf-8") as f:
     images = list(csv.DictReader(f))
@@ -28,8 +30,20 @@ images = sorted(images, key=lambda item: item["date"])
 items = []
 for image in images:
     path = Path(image["path"])
+    thumbnail = path.with_name(path.stem + "-thumb.jpg")
     caption = html.escape(f"{image['tournament']} ({image["date"]})", quote=True)
-    items.append(f"![{caption}]({path}){{.lightbox group='overlays' height=7em}}")
+    original_url = html.escape(thumbnail.as_posix(), quote=True)
+    items.append(f"""
+    <a
+        href="{html.escape(path.as_posix(), quote=True)}"
+        class="glightbox"
+        data-gallery="overlays"
+        title="{caption}"
+    >
+        <img src="{original_url}" alt="{caption}" class="figure-img" loading="lazy" />
+    </a>
+    """)
 
-display(Markdown(("\n").join(items)))
+images = ("\n").join(items)
+display(HTML(f"<div><figure class='figure'><p>{images}</p></figure></div>"))
 ```
